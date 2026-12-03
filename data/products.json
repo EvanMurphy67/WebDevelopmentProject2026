@@ -1,93 +1,75 @@
+
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
-    "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 29.99,
+    "name": "PlayStation 5 Slim",
+    "category": "Consoles",
+    "description": "A powerful gaming console with fast loading times and immersive gameplay.",
+    "price": 449.99,
     "image": "/images/products/product1.svg",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "alt": "PlayStation 5 Slim console"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
-    "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 13.95,
-    "image": "/images/products/product2.svg",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "name": "Xbox Series X",
+    "category": "Consoles",
+    "description": "Experience high quality gaming with the Xbox Series X console.",
+    "price": 499.99,
+    "image": "/images/products/product1.svg",
+    "alt": "Xbox Series X console"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
-    "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "/images/products/product-3.svg",
-    "alt": "Placeholder image for Decaf Colombian"
+    "name": "Nintendo Switch 2",
+    "category": "Consoles",
+    "description": "Enjoy your favourite games at home or on the go.",
+    "price": 469.99,
+    "image": "/images/products/product1.svg",
+    "alt": "Nintendo Switch 2 console"
   },
   {
     "id": "4",
-    "name": "Ethiopian Single Origin",
-    "category": "Coffee",
-    "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
-    "image": "/images/products/product-4.svg",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "name": "DualSense Wireless Controller",
+    "category": "Accessories",
+    "description": "A wireless controller featuring haptic feedback and adaptive triggers.",
+    "price": 74.99,
+    "image": "/images/products/product1.svg",
+    "alt": "Wireless gaming controller"
   },
   {
     "id": "5",
-    "name": "Ceramic Pour-Over",
-    "category": "Brewing",
-    "description": "Hand-glazed dripper that brews one perfect cup at a time.",
-    "price": 24.0,
-    "image": "/images/products/product-5.svg",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "name": "Xbox Wireless Controller",
+    "category": "Accessories",
+    "description": "A comfortable wireless controller for Xbox and compatible devices.",
+    "price": 59.99,
+    "image": "/images/products/product1.svg",
+    "alt": "Xbox wireless controller"
   },
   {
     "id": "6",
-    "name": "Glass Cafetière",
-    "category": "Brewing",
-    "description": "Classic 8-cup French press with a stainless steel filter.",
-    "price": 29.99,
-    "image": "/images/products/product-6.svg",
-    "alt": "Placeholder image for Glass Cafetière"
+    "name": "SteelSeries Gaming Headset",
+    "category": "Accessories",
+    "description": "A comfortable gaming headset with clear audio and a built-in microphone.",
+    "price": 89.99,
+    "image": "/images/products/headset.jpg",
+    "alt": "Black gaming headset"
   },
   {
     "id": "7",
-    "name": "Hand Coffee Grinder",
-    "category": "Brewing",
-    "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
-    "image": "/images/products/product-7.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "name": "EA SPORTS FC 27",
+    "category": "Games",
+    "description": "Experience football gaming with your favourite teams and players.",
+    "price": 69.99,
+    "image": "/images/products/product1.svg",
+    "alt": "Football video game"
   },
   {
     "id": "8",
-    "name": "Gooseneck Kettle",
-    "category": "Brewing",
-    "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
-    "image": "/images/products/product-8.svg",
-    "alt": "Placeholder image for Gooseneck Kettle"
-  },
-  {
-    "id": "9",
-    "name": "Travel Mug",
-    "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
-    "image": "/images/products/product-9.svg",
-    "alt": "Placeholder image for Travel Mug"
-  },
-  {
-    "id": "10",
-    "name": "Gaming Headset",
-    "category": "Electronics",
-    "description": "A comfortable gaming headset with high-quality sound.",
-    "price": 49.99,
-    "image": "/images/products/headset.jpg",
-    "alt": "Black gaming headset"
-}
-
+    "name": "Minecraft",
+    "category": "Games",
+    "description": "Explore, build and survive in an open world full of possibilities.",
+    "price": 29.99,
+    "image": "/images/products/product1.svg",
+    "alt": "Minecraft video game"
+  }
 ]
