@@ -323,3 +323,25 @@ button:hover {
     color: #a855f7;
 }
 
+.cart-page {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.cart-page h1 {
+    margin-bottom: 15px;
+}
+
+#cart-items {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#cart-items li {
+    margin-bottom: 30px;
+}
+
+
