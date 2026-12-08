@@ -45,9 +45,9 @@ app.use(express.static('public'));
 app.get('/', (req, res) => {
 
   // set active for navigation
-  state={home:true}
+  const state = { home: true };
   // set specifics for <head>
-  head={title: "Home - ATU Gaming"}
+  const head = { title: "Home - ATU Gaming" };
   // pass object to to render in "index"
   res.render('index', {state, head});
   // send this to terminal where node app is running
@@ -57,9 +57,9 @@ app.get('/', (req, res) => {
 
 // contact route
 app.get('/contact', (req, res) => {
-    state={contact : true}
-    head={title:"Contact - ATU Gaming"}
-    res.render('contact', { state, head});
+    const state = { contact: true };
+    const head = { title: "Contact - ATU Gaming" };
+    res.render('contact', { state, head });
     console.log('contact')
   });
 
