@@ -239,3 +239,16 @@ button:hover {
     }
 }
 
+.about-page {
+    max-width: 850px;
+    margin: 30px auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.about-page h2 {
+    color: #a855f7;
+    margin-top: 30px;
+}

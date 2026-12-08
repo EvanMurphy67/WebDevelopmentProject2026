@@ -64,6 +64,17 @@ app.get('/contact', (req, res) => {
   });
 
 
+// about us route
+app.get('/about', (req, res) => {
+    const state = { about: true };
+    const head = { title: 'About Us - ATU Gaming' };
+
+    res.render('about', { state, head });
+    console.log('about');
+});
+
+
+
 // shop route - lists every product
 app.get('/shop', (req, res) => {
   const state = { shop: true };
