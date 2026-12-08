@@ -100,8 +100,13 @@ button:hover {
     }
 
     nav ul {
-        gap: 15px;
+        gap: 12px;
         flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
     }
 
     .product-grid {
@@ -109,7 +114,6 @@ button:hover {
     }
 }
 
-/* Homepage */
 .home-page {
     text-align: center;
 }
