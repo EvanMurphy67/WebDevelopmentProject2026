@@ -344,4 +344,19 @@ button:hover {
     margin-bottom: 30px;
 }
 
+.checkout-page {
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
 
+.checkout-page textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #252525;
+    color: white;
+}
