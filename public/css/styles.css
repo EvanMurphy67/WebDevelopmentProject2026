@@ -158,3 +158,43 @@ button:hover {
     border-radius: 8px;
     margin-bottom: 25px;
 }
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card img {
+    height: 170px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.product-card h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+.product-link {
+    color: white;
+    text-decoration: none;
+}
+
+.product-link:hover {
+    color: #a855f7;
+}
+
+.product-category {
+    font-size: 14px;
+    color: #aaaaaa;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.product-card button {
+    align-self: flex-start;
+}
