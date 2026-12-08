@@ -6,7 +6,7 @@
     "category": "Consoles",
     "description": "A powerful gaming console with fast loading times and immersive gameplay.",
     "price": 449.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/sony-playstation-5-slim.png",
     "alt": "PlayStation 5 Slim console"
   },
   {
@@ -15,7 +15,7 @@
     "category": "Consoles",
     "description": "Experience high quality gaming with the Xbox Series X console.",
     "price": 499.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/xbox.webp",
     "alt": "Xbox Series X console"
   },
   {
@@ -24,7 +24,7 @@
     "category": "Consoles",
     "description": "Enjoy your favourite games at home or on the go.",
     "price": 469.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/switch2.webp",
     "alt": "Nintendo Switch 2 console"
   },
   {
@@ -33,7 +33,7 @@
     "category": "Accessories",
     "description": "A wireless controller featuring haptic feedback and adaptive triggers.",
     "price": 74.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/ps5controller.jpg",
     "alt": "Wireless gaming controller"
   },
   {
@@ -42,7 +42,7 @@
     "category": "Accessories",
     "description": "A comfortable wireless controller for Xbox and compatible devices.",
     "price": 59.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/xboxcontroller.webp",
     "alt": "Xbox wireless controller"
   },
   {
@@ -60,7 +60,7 @@
     "category": "Games",
     "description": "Experience football gaming with your favourite teams and players.",
     "price": 69.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/fc27.webp",
     "alt": "Football video game"
   },
   {
@@ -69,7 +69,7 @@
     "category": "Games",
     "description": "Explore, build and survive in an open world full of possibilities.",
     "price": 29.99,
-    "image": "/images/products/product1.svg",
+    "image": "/images/products/minecraft.webp",
     "alt": "Minecraft video game"
   }
 ]
