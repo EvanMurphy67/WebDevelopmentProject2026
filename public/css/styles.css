@@ -50,7 +50,7 @@ nav a {
 
 nav a:hover,
 nav a.active {
-    color: var(--accent);
+    color: #c084fc;
 }
 
 h1 {
@@ -199,6 +199,7 @@ button:hover {
     background-color: var(--button-colour);
     border: none;
     padding: 12px 24px;
+    color: white;
 }
 
 .home-page .btn:hover {
@@ -323,7 +324,11 @@ button:hover {
 }
 
 .account-page a {
-    color: var(--accent);
+    color: #c084fc;
+}
+
+.account-page a:hover {
+    color: white;
 }
 
 .cart-page {
@@ -362,4 +367,12 @@ button:hover {
     border: 1px solid var(--input-border);
     background-color: var(--secondary-background);
     color: var(--text-colour);
+}
+
+#cart-items a {
+    color: #c084fc;
+}
+
+#cart-items a:hover {
+    color: white;
 }
