@@ -198,3 +198,44 @@ button:hover {
 .product-card button {
     align-self: flex-start;
 }
+
+.product-detail {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.product-detail-image {
+    width: 45%;
+    max-height: 350px;
+    object-fit: contain;
+    background-color: #252525;
+    border-radius: 8px;
+}
+
+.product-detail-info {
+    flex: 1;
+}
+
+.product-detail-price {
+    color: #a855f7;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+@media (max-width: 600px) {
+    .product-detail {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .product-detail-image {
+        width: 100%;
+    }
+}
+
