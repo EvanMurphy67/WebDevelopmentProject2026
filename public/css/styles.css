@@ -287,3 +287,39 @@ button:hover {
     margin-top: 10px;
 }
 
+.account-page {
+    max-width: 500px;
+    margin: 30px auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.account-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.account-form label {
+    font-weight: bold;
+}
+
+.account-form input {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #252525;
+    color: white;
+}
+
+.account-form button {
+    margin-top: 10px;
+}
+
+.account-page a {
+    color: #a855f7;
+}
+

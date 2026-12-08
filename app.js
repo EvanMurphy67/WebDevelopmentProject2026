@@ -74,6 +74,22 @@ app.get('/about', (req, res) => {
 });
 
 
+// register route
+app.get('/register', (req, res) => {
+    const state = {};
+    const head = { title: 'Register - ATU Gaming' };
+
+    res.render('register', { state, head });
+});
+
+// login route
+app.get('/login', (req, res) => {
+    const state = {};
+    const head = { title: 'Login - ATU Gaming' };
+
+    res.render('login', { state, head });
+});
+
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
