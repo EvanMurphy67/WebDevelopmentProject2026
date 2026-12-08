@@ -1,20 +1,34 @@
+
+:root {
+    --background: #121212;
+    --card-background: #1e1e1e;
+    --secondary-background: #252525;
+    --text-colour: white;
+    --muted-text: #cccccc;
+    --accent: #a855f7;
+    --button-colour: #7e22ce;
+    --border-colour: #333;
+    --input-border: #555;
+    --font-family: Arial, sans-serif;
+    --spacing: 20px;
+}
+
 html, body {
     margin: 0;
     padding: 0;
-    background-color: #121212;
-    color: white;
-    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text-colour);
+    font-family: var(--font-family);
 }
 
 body {
     max-width: 1200px;
     margin: auto;
-    padding: 20px;
+    padding: var(--spacing);
 }
 
-
 nav {
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 15px;
     border-radius: 8px;
     margin-bottom: 30px;
@@ -29,61 +43,89 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: var(--text-colour);
     text-decoration: none;
     font-weight: bold;
 }
 
 nav a:hover,
 nav a.active {
-    color: #a855f7;
+    color: var(--accent);
 }
 
-
 h1 {
-    color: #a855f7;
+    color: var(--accent);
 }
 
 h2 {
-    color: white;
+    color: var(--text-colour);
 }
-
 
 p {
-    color: #cccccc;
+    color: var(--muted-text);
     line-height: 1.6;
 }
-
 
 .product-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
-    padding: 20px 0;
+    gap: var(--spacing);
+    padding: var(--spacing) 0;
 }
 
 .product-card {
-    background-color: #1e1e1e;
-    border: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-colour);
     border-radius: 10px;
     padding: 15px;
 }
 
 .product-card img {
     width: 100%;
-    height: 180px;
+    height: 170px;
     object-fit: contain;
-    background-color: #252525;
+    background-color: var(--secondary-background);
     border-radius: 6px;
 }
 
 .product-card:hover {
-    border-color: #a855f7;
+    border-color: var(--accent);
+}
+
+.product-card h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+.product-link {
+    color: var(--text-colour);
+    text-decoration: none;
+}
+
+.product-link:hover {
+    color: var(--accent);
+}
+
+.product-category {
+    font-size: 14px;
+    color: #aaaaaa;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.product-card button {
+    align-self: flex-start;
 }
 
 button {
-    background-color: #7e22ce;
-    color: white;
+    background-color: var(--button-colour);
+    color: var(--text-colour);
     border: none;
     padding: 10px 16px;
     border-radius: 5px;
@@ -112,6 +154,15 @@ button:hover {
     .product-grid {
         grid-template-columns: 1fr;
     }
+
+    .product-detail {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .product-detail-image {
+        width: 100%;
+    }
 }
 
 .home-page {
@@ -119,7 +170,7 @@ button:hover {
 }
 
 .hero {
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 70px 20px;
     border-radius: 10px;
     margin-bottom: 30px;
@@ -140,12 +191,12 @@ button:hover {
 }
 
 .home-intro h2 {
-    color: #a855f7;
+    color: var(--accent);
     margin-bottom: 15px;
 }
 
 .home-page .btn {
-    background-color: #7e22ce;
+    background-color: var(--button-colour);
     border: none;
     padding: 12px 24px;
 }
@@ -158,58 +209,18 @@ button:hover {
     width: 80%;
     max-height: 350px;
     object-fit: cover;
-    border: 2px solid white;
+    border: 2px solid var(--text-colour);
     border-radius: 8px;
     margin-bottom: 25px;
-}
-
-.product-card {
-    display: flex;
-    flex-direction: column;
-}
-
-.product-card img {
-    height: 170px;
-    width: 100%;
-    object-fit: contain;
-}
-
-.product-card h2 {
-    font-size: 21px;
-    margin-top: 10px;
-}
-
-.product-link {
-    color: white;
-    text-decoration: none;
-}
-
-.product-link:hover {
-    color: #a855f7;
-}
-
-.product-category {
-    font-size: 14px;
-    color: #aaaaaa;
-    margin-bottom: 5px;
-}
-
-.product-price {
-    font-weight: bold;
-    margin-top: auto;
-}
-
-.product-card button {
-    align-self: flex-start;
 }
 
 .product-detail {
     display: flex;
     align-items: center;
     gap: 40px;
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 30px;
-    border: 1px solid #333;
+    border: 1px solid var(--border-colour);
     border-radius: 10px;
     margin-top: 25px;
 }
@@ -218,7 +229,7 @@ button:hover {
     width: 45%;
     max-height: 350px;
     object-fit: contain;
-    background-color: #252525;
+    background-color: var(--secondary-background);
     border-radius: 8px;
 }
 
@@ -227,44 +238,32 @@ button:hover {
 }
 
 .product-detail-price {
-    color: #a855f7;
+    color: var(--accent);
     font-size: 24px;
     margin: 20px 0;
-}
-
-@media (max-width: 600px) {
-    .product-detail {
-        flex-direction: column;
-        padding: 15px;
-    }
-
-    .product-detail-image {
-        width: 100%;
-    }
 }
 
 .about-page {
     max-width: 850px;
     margin: 30px auto;
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 30px;
     border-radius: 10px;
-    border: 1px solid #333;
+    border: 1px solid var(--border-colour);
 }
 
 .about-page h2 {
-    color: #a855f7;
+    color: var(--accent);
     margin-top: 30px;
 }
-
 
 .contact-page {
     max-width: 650px;
     margin: 30px auto;
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 30px;
     border-radius: 10px;
-    border: 1px solid #333;
+    border: 1px solid var(--border-colour);
 }
 
 .contact-form {
@@ -282,9 +281,9 @@ button:hover {
 .contact-form textarea {
     padding: 12px;
     border-radius: 5px;
-    border: 1px solid #555;
-    background-color: #252525;
-    color: white;
+    border: 1px solid var(--input-border);
+    background-color: var(--secondary-background);
+    color: var(--text-colour);
 }
 
 .contact-form button {
@@ -294,10 +293,10 @@ button:hover {
 .account-page {
     max-width: 500px;
     margin: 30px auto;
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 30px;
     border-radius: 10px;
-    border: 1px solid #333;
+    border: 1px solid var(--border-colour);
 }
 
 .account-form {
@@ -314,9 +313,9 @@ button:hover {
 .account-form input {
     padding: 12px;
     border-radius: 5px;
-    border: 1px solid #555;
-    background-color: #252525;
-    color: white;
+    border: 1px solid var(--input-border);
+    background-color: var(--secondary-background);
+    color: var(--text-colour);
 }
 
 .account-form button {
@@ -324,7 +323,7 @@ button:hover {
 }
 
 .account-page a {
-    color: #a855f7;
+    color: var(--accent);
 }
 
 .cart-page {
@@ -337,8 +336,8 @@ button:hover {
 }
 
 #cart-items {
-    background-color: #1e1e1e;
-    border: 1px solid #333;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-colour);
     border-radius: 10px;
     padding: 20px;
     margin-top: 20px;
@@ -351,16 +350,16 @@ button:hover {
 .checkout-page {
     max-width: 600px;
     margin: 30px auto;
-    background-color: #1e1e1e;
+    background-color: var(--card-background);
     padding: 30px;
     border-radius: 10px;
-    border: 1px solid #333;
+    border: 1px solid var(--border-colour);
 }
 
 .checkout-page textarea {
     padding: 12px;
     border-radius: 5px;
-    border: 1px solid #555;
-    background-color: #252525;
-    color: white;
+    border: 1px solid var(--input-border);
+    background-color: var(--secondary-background);
+    color: var(--text-colour);
 }
